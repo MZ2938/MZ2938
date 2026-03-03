@@ -1,16 +1,26 @@
-## Hi there 👋
+# Bienvenue sur mon profil GitHub ! 👋
 
-<!--
-**MZ2938/MZ2938** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis E, élève en Terminale (Spécialités Maths, Physique-Chimie, NSI en 1ère). 
+Passionné par les sciences et l'informatique, j'utilise le code pour modéliser des phénomènes physiques et explorer l'algorithmique.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projets Phares
+
+### ⚡ Simulateur de Circuits Logiques
+Un moteur de simulation développé avec **Pygame** permettant de concevoir des circuits complexes (portes NAND/NOR, bascules, additionneurs).
+* **Concepts clés :** Programmation Orientée Objet (POO), Algèbre de Boole, Graphes.
+* [Lien vers le projet](https://github.com/MZ0239/nom-du-repo-circuit)
+
+### 🌌 Simulation N-Body
+Modélisation de l'interaction gravitationnelle entre plusieurs corps célestes.
+* **Concepts clés :** Calcul vectoriel, Méthode d'Euler, Dynamique Newtonienne.
+* [Lien vers le projet](https://github.com/MZ2938/N-body-simulation)
+
+---
+
+## 🛠 Compétences & Outils
+
+* **Langages :** Python, Markdown, LaTeX
+* **Bibliothèques :** Pygame, NumPy, Matplotlib
+* **Outils :** Git, Visual Studio Code
