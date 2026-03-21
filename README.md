@@ -11,7 +11,7 @@ Passionate about algorithms and scientific computing — I use code to explore m
 Interactive visualizer for vertex graph coloring, developed during a research internship at **Université Sorbonne Paris Nord** (10th grade).
 Implements and compares three algorithms: Greedy, Welsh-Powell, and DSATUR.
 <div align="center">
-  <img src="graph-coloring.png" alt="Demo Graph coloring" width="700"/>
+  <img src="graph-coloring.png" alt="Demo Graph coloring" width="500"/>
 </div>
 
 ### [⚡ Logic Circuit Simulator](https://github.com/MZ0239/nom-du-repo-circuit)
