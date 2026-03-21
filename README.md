@@ -7,7 +7,7 @@ Passionate about algorithms and scientific computing — I use code to explore m
 
 ## 📂 Projects
 
-### [🎨 Graph Coloring Visualizer](https://github.com/MZ02398/graph-coloring)
+### [🎨 Graph Coloring Visualizer](https://github.com/MZ2938/graph-coloring)
 Interactive visualizer for vertex graph coloring, developed during a research internship at **Université Sorbonne Paris Nord** (10th grade).
 Implements and compares three algorithms: Greedy, Welsh-Powell, and DSATUR.
 <div align="center">
