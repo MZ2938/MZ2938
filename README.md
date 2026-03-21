@@ -1,26 +1,29 @@
-# Bienvenue sur mon profil GitHub ! 👋
+# Hi there 👋
 
-Je suis E, élève en Terminale (Spécialités Maths, Physique-Chimie, NSI en 1ère). 
-Passionné par les sciences et l'informatique, j'utilise le code pour modéliser des phénomènes physiques et explorer l'algorithmique.
-
----
-
-## 🚀 Projets Phares
-
-
-### [⚡ Simulateur de Circuits Logique](https://github.com/MZ0239/nom-du-repo-circuit)
-Un moteur de simulation développé avec **Pygame** permettant de concevoir des circuits complexes (portes NAND/NOR, bascules, additionneurs).
-* **Concepts clés :** Programmation Orientée Objet (POO), Algèbre de Boole, Graphes.
-
-###
-### [🌌 Simulation N-Body](https://github.com/MZ2938/N-body-simulation)
-Modélisation de l'interaction gravitationnelle entre plusieurs corps célestes.
-* **Concepts clés :** Calcul vectoriel, Méthode d'Euler, Dynamique Newtonienne.
+I am a final year high school student in France (Maths, Physics-Chemistry, Computer Science).
+Passionate about algorithms and scientific computing — I use code to explore mathematical problems and model physical phenomena.
 
 ---
 
-## 🛠 Compétences & Outils
+## 📂 Projects
 
-* **Langages :** Python, Markdown, LaTeX
-* **Bibliothèques :** Pygame, NumPy, Matplotlib
-* **Outils :** Git, Visual Studio Code
+### [🎨 Graph Coloring Visualizer](https://github.com/MZ0239/graph-coloring)
+Interactive visualizer for vertex graph coloring, developed during a research internship at **Université Sorbonne Paris Nord** (10th grade).
+Implements and compares three algorithms: Greedy, Welsh-Powell, and DSATUR.
+<div align="center">
+  <img src="graph-coloring.png" alt="Demo Graph coloring" width="700"/>
+</div>
+
+### [⚡ Logic Circuit Simulator](https://github.com/MZ0239/nom-du-repo-circuit)
+A simulation engine built with **Pygame** to design and test digital circuits (NAND/NOR gates, flip-flops, adders).
+
+### [🌌 N-Body Simulation](https://github.com/MZ2938/N-body-simulation)
+Gravitational simulation of multiple celestial bodies using the **Leapfrog integrator** — a symplectic method that conserves energy better than Euler's method.
+
+---
+
+## 🛠 Skills & Tools
+
+- **Languages:** Python, Markdown, LaTeX
+- **Libraries:** Pygame, NumPy, Matplotlib
+- **Tools:** Git, Visual Studio Code
