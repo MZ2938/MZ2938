@@ -14,8 +14,11 @@ Implements and compares three algorithms: Greedy, Welsh-Powell, and DSATUR.
   <img src="graph-coloring.png" alt="Demo Graph coloring" width="500"/>
 </div>
 
-### [⚡ Logic Circuit Simulator](https://github.com/MZ0239/nom-du-repo-circuit)
-A simulation engine built with **Pygame** to design and test digital circuits (NAND/NOR gates, flip-flops, adders).
+### [⚡ Logic Circuit Simulator](https://github.com/MZ2938/logic-circuit-simulator)
+A simulation engine built with **Pygame** to design and test digital circuits (NAND/NOR gates, adders).
+<div align="center">
+  <img src="circuit.png" alt="Demo logic-circuit" width="500"/>
+</div>
 
 ### [🌌 N-Body Simulation](https://github.com/MZ2938/N-body-simulation)
 Gravitational simulation of multiple celestial bodies using the **Leapfrog integrator** — a symplectic method that conserves energy better than Euler's method.
