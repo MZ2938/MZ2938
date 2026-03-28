@@ -21,8 +21,10 @@ A simulation engine built with **Pygame** to design and test digital circuits (N
 </div>
 
 ### [🌌 N-Body Simulation](https://github.com/MZ2938/N-body-simulation)
-Gravitational simulation of multiple celestial bodies using the **Leapfrog integrator** — a symplectic method that conserves energy better than Euler's method.
-
+Gravitational simulation of multiple celestial bodies using Euler's method.
+<div align="center">
+  <img src="nbody.png" alt="Demo nbody simulation" width="500"/>
+</div>
 ---
 
 ## 🛠 Skills & Tools
