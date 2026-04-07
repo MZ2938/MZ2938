@@ -1,7 +1,7 @@
 # Hi there 👋
 
-I am a final year high school student in France (Maths, Physics-Chemistry, Computer Science).
-Passionate about algorithms and scientific computing — I use code to explore mathematical problems and model physical phenomena.
+I am a final year high school student in France (Maths, Physics-Chemistry, Computer Science). 
+I use code to explore mathematical problems and model physical phenomena.
 
 ---
 
@@ -25,7 +25,6 @@ Gravitational simulation of multiple celestial bodies using Euler's method.
 <div align="center">
   <img src="nbody.png" alt="Demo nbody simulation" width="500"/>
 </div>
----
 
 ## 🛠 Skills & Tools
 
